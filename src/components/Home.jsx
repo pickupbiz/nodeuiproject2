@@ -13,6 +13,7 @@ export const Home = () => {
         getData();
     }, [])
 
+
     return (
         <div>
             <h1>{data}</h1>
